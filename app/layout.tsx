@@ -17,25 +17,21 @@ const _inter = Inter({
   variable: "--font-sans",
 })
 
+
 // Base URL for canonical and OG tags
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "https://regnararealty.in"
 
-export const metadata: Metadata = {
-  title: "Regnara Realty Developers Pvt. Ltd. | Premium Real Estate | Lucknow",
+export const metadata = {
+  title: "Regnara Realty Developers Pvt. Ltd. | Luxury Apartments in Lucknow",
   description:
-    "Regnara Realty Developers Pvt. Ltd. — Building premium residential, commercial, and township projects in Lucknow, Uttar Pradesh. Quality construction, timely delivery, trusted relationships.",
+    "Premium lifestyle apartments, township and commercial projects in Lucknow. Temple, clubhouse, modern amenities and trusted construction by Regnara Realty.",
   keywords: [
-    "real estate developer Lucknow",
-    "residential apartments Lucknow",
-    "commercial property Lucknow",
-    "township development UP",
+    "Lucknow apartments",
+    "Luxury flats Lucknow",
     "Regnara Realty",
-    "property investment Lucknow",
-    "joint venture real estate",
-    "luxury apartments Lucknow",
-    "plots Lucknow",
-    "RERA approved projects UP",
-    "real estate company Lucknow",
+    "2 BHK Lucknow",
+    "3 BHK flats Lucknow",
+    "Township Lucknow",
   ],
   generator: "Next.js",
   applicationName: "Regnara Realty",
